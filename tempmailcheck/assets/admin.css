@@ -1,0 +1,61 @@
+/* TempMailCheck settings page. */
+.tempmailcheck-intro,
+.tempmailcheck-privacy {
+	max-width: 760px;
+}
+
+.tempmailcheck-stats {
+	max-width: 760px;
+	margin: 16px 0;
+	padding: 4px 16px 12px;
+	background: #fff;
+	border: 1px solid #c3c4c7;
+	border-left: 4px solid #667eea;
+}
+
+.tempmailcheck-stats h2 {
+	margin-bottom: 4px;
+}
+
+.tempmailcheck-count {
+	margin-right: 4px;
+	font-size: 2em;
+	font-weight: 600;
+	line-height: 1.2;
+	vertical-align: middle;
+}
+
+.tempmailcheck-breakdown {
+	margin: 0 0 8px;
+}
+
+.tempmailcheck-last-error {
+	color: #8a2424;
+}
+
+.tempmailcheck-option {
+	margin: 0 0 12px;
+}
+
+.tempmailcheck-unavailable,
+.tempmailcheck-unavailable .description {
+	color: #8c8f94;
+}
+
+.tempmailcheck-note {
+	font-style: italic;
+}
+
+.tempmailcheck-test-result {
+	display: inline-block;
+	margin-left: 8px;
+	vertical-align: middle;
+}
+
+.tempmailcheck-test-result.is-success {
+	color: #00701a;
+}
+
+.tempmailcheck-test-result.is-error {
+	color: #b32d2e;
+}
